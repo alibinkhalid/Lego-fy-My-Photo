@@ -1,0 +1,5 @@
+{
+  "name": "LEGO-fy My Photo",
+  "description": "An application that transforms your photos into LEGO-style artwork using AI. Upload an image and watch as it's rebuilt with digital LEGO bricks, creating a unique and playful version of your picture.",
+  "requestFramePermissions": []
+}
